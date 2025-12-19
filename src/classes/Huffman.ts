@@ -2,7 +2,7 @@ import { text } from 'd3';
 import { useEffect, useState } from 'react';
 import { assert } from '../util';
 
-const LEFT = 0;
+const LEFT = 0;//use to represent the left and right children of a node in the Huffman Tree
 const RIGHT = 1;
 interface LeafNode {
   char: string;
@@ -136,7 +136,7 @@ export function genenrateCompressedData(
   text: string,
   tree: TreeNode | undefined,
 ): CompressedHuffmanData {
-  const lookupTable: Partial<Record<string, BitString>> = {};
+  const lookupTable: Partial<Record<string, BitString>> = {};//“An object where the keys are strings, and the values are either BitString or possibly undefined.”
 
   // build the lookup table
   (function r(node: TreeNode | undefined, bits: BitString) {
@@ -168,7 +168,7 @@ export function useHuffmanCompressedData(
 
   useEffect(() => {
     setVal(genenrateCompressedData(text, tree));
-  }, [/*text, */ tree]);
+  }, [tree]);
 
   return val;
 }

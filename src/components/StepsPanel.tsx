@@ -222,16 +222,9 @@ const StepsPanel: React.FC<CommonArgs> = ({
           Reset
         </button>
         <GetFile setDisplayText={setDisplayText} resetPage={reset} />
-        <a
-          href="https://github.com/finnegantdewitt/compression-visualizer"
-          target="_blank"
-        >
-          <img
-            style={{ float: 'right' }}
-            className="github-icon"
-            src={GithubLogo}
-          />
-        </a>
+  
+          
+        
       </div>
       <div>
         <ol>
